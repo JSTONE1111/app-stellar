@@ -18,7 +18,7 @@
     "@types/sha.js": "^2.4.4",
     "@zondax/zemu": "^0.50.2",
     "jest": "29.2.2",
-    "sha.js": "^2.4.9",
+    "sha.js": "^2.4.12",
     "tests-common": "file:../tests_common_js",
     "ts-jest": "^29.0.3",
     "typescript": "^5.4.5"
